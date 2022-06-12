@@ -56,6 +56,7 @@ First make sure that you are working with the correct commit (check the hash) or
 - [ ]  Scroll to the bottom of the settings tab, test reset/backup/restore buttons
 - [ ]  Click on a filter in 3p-filters and make sure that asset viewer works
 - [ ]  Test all the import/export/apply buttons for "My Filters"
+- [ ]  Test reversing 'adn-allow' rules on "My Filters" (e.g.: https://github.com/dhowe/AdNauseam/issues/2110)
 - [ ]  Test that import/export buttons work for "My Rules"
 - [ ]  Test creating deleting and modifying the rules in "My Rules" (make sure to test `strictBlock` which is AdNauseam-specific 
 - [ ]  Test whitelist
