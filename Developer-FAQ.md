@@ -215,7 +215,7 @@ Thus for most cases ‘Strict Blocking’ mode is NOT recommended However, if yo
 -----------
 #### What is the Strict Block List?
 
-In AdNauseam since {{VERSION_NUMBER}} the **Strict Block List** was implemented in AdNauseam. It allows users to strict block specific domains more easily.
+In AdNauseam since [v3.13.1](https://github.com/dhowe/AdNauseam/releases/tag/v3.13.1) the **Strict Block List** was implemented in AdNauseam. It allows users to strict block specific domains more easily.
 
 ![Screenshot 2022-03-31 at 21 40 10](https://user-images.githubusercontent.com/4967860/161135877-01c13e99-bce2-4e00-8bb2-d9b6b3833451.png)
 
