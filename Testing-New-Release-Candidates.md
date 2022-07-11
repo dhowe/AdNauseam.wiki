@@ -225,6 +225,11 @@ DNT: Go to a DNT page (Ex: duckduckgo.com) and check the following items:
 - [ ]  Make sure that both buttons "Update Now" and "Purge All Caches" toggle correctly
 - [ ]  Test "Update" button for adnauseam.txt on "filterlists" page
 - [ ]  Test "Update" button for Eff list on "whitelists" page
+- [ ] Test unpack manual update
+ 1. Update the folder where Adnauseam is installed with the new version
+ 2. Close the browser
+ 3. Make sure that Adnauseam is still installed
+ 4. Make sure all the settings from previous installation are present
 
 After going through all the tests, check:
 [How do I create a new release](https://github.com/dhowe/AdNauseam/wiki/Developer-FAQ#how-do-i-create-a-new-release) and 
