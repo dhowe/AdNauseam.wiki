@@ -30,7 +30,6 @@ Our workflow for updating translations is as follows (assumes Crowdin Manager pe
 &nbsp;
 
 **_Screenshot for updating source `adnauseam.json`_**:
-![1](https://cloud.githubusercontent.com/assets/2461812/18377999/cdc54c16-769c-11e6-89df-b432a28c1bda.PNG)
-
+<img width="1343" alt="Screenshot 2022-10-18 at 05 48 51" src="https://user-images.githubusercontent.com/4967860/196331123-41456d76-bc50-4415-ace3-94716188fec6.png">
 
 
