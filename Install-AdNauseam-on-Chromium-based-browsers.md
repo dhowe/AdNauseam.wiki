@@ -49,6 +49,7 @@ If __Google has lost your trust__, as it has ours, you might want to move to a b
 
 * Go back to [Firefox](https://getfirefox.com), or a derivative like [WaterFox](https://www.waterfoxproject.org/)
 * Try one of the many non-Google versions of Chromium, such as:
+    * [Brave](https://brave.com/)
     * [Comodo Dragon](https://www.comodo.com/home/browsers-toolbars/browser.php)
     * [Vivaldi](http://www.vivaldi.com/)
     * [Centbrowser](https://www.centbrowser.com/)
