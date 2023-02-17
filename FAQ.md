@@ -64,6 +64,7 @@
 ## How?
 
 #### How do I install AdNauseam?
+
 You can find easy install links for AdNauseam on <a href="https://addons.mozilla.org/en-US/firefox/addon/adnauseam/" target="_new">Firefox</a>, or <a href="https://addons.opera.com/en/extensions/details/adnauseam-2" target="_new">Opera</a>. Just click 'install' and get started. For *Chromium-based browsers* (Chrome, Brave, Edge etc..), you will need to follow [these instructions](https://github.com/dhowe/AdNauseam/wiki/Install-AdNauseam-on-Chromium-based-browsers).
 
 _Note: you should always disable other adblockers while using AdNauseam_
@@ -76,7 +77,7 @@ _Note: you should always disable other adblockers while using AdNauseam_
 
 #### What browsers does AdNauseam work with?
 
-AdNauseam is compatible with all Chromium-based based browsers (e.g. Opera, Iron, Comodo Dragon, Vivaldi, etc), as well as Firefox derivatives (e.g., ~~Firefox Mobile~~, Waterfox, etc). It requires workarounds on [Google Chrome](https://github.com/dhowe/AdNauseam/wiki/Install-AdNauseam-on-Chrome-Without-Google's-Permission) (and on a certain paternal Firefox [derivative](https://forum.palemoon.org/viewtopic.php?t=16504])), where it has been disallowed. If you are interested in working on a version for another browser, please [contact the developers](mailto:adnauseam@rednoise.org) directly (please do not create a github issue for such requests). <p>Note that AdNauseam *no longer* recommends Firefox since extension support was unilaterally removed from Firefox mobile (with the exception of a handful of pre-approved addons). We hope that Mozilla reconsiders this unfortunate decision which so clearly diminishes user freedom and autonomy in browsing. In the meantime, why not try [Waterfox](https://www.waterfox.net/) ?
+AdNauseam is compatible with all Chromium-based based browsers (e.g. Brave, Opera, Iron, Comodo Dragon, Vivaldi, Kiwi etc), as well as Firefox derivatives (e.g., ~~Firefox Mobile~~, Waterfox, etc). It requires workarounds on [Google Chrome](https://github.com/dhowe/AdNauseam/wiki/Install-AdNauseam-on-Chrome-Without-Google's-Permission) (and on a certain paternal Firefox [derivative](https://forum.palemoon.org/viewtopic.php?t=16504])), where it has been disallowed. If you are interested in working on a version for another browser, please [contact the developers](mailto:adnauseam@rednoise.org) directly (please do not create a github issue for such requests). <p>Note that AdNauseam *no longer* recommends Firefox since extension support was unilaterally removed from Firefox mobile (with the exception of a handful of pre-approved addons). We hope that Mozilla reconsiders this unfortunate decision which so clearly diminishes user freedom and autonomy in browsing. In the meantime, why not try [Waterfox](https://www.waterfox.net/) ?
 
 #### Is AdNauseam compatible with Firefox Web Extensions?
 
