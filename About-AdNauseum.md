@@ -1,5 +1,5 @@
-### AdNauseam
-#### Clicking Ads So You Don’t Have To
+## AdNauseam
+### Clicking Ads So You Don’t Have To
 
 As online advertising becomes more automatic, universal and unsanctioned, AdNauseam works to complete the cycle by automating ad-clicks on behalf of the target audience. Built atop uBlock Origin, AdNauseam quietly clicks every blocked ad, registering visits on the ad networks' databases. As the data gathered shows an omnivorous click-stream, user profiling, targeting and surveillance becomes futile.
 
