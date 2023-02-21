@@ -54,4 +54,12 @@ If __Google has lost your trust__, as it has ours, you might want to move to a b
     * [Vivaldi](http://www.vivaldi.com/)
     * [Centbrowser](https://www.centbrowser.com/)
 
+## Optimal configuration for Ad Collection on Brave
+
+Brave blocks Ads by default and trackers, so if you want to optimise its configuration in order to have the most amount of ads collected and clicked, change the "tracking and ads blocking" to "Disabled". AdNauseam will still continue to be blocking trackers and hiding ads, but clicking and collecting the most of them as intended by the extension.
+     
+<img width="1086" alt="Screenshot 2023-02-21 at 02 49 08" src="https://user-images.githubusercontent.com/4967860/220227228-a8176dae-1b80-4d1e-8250-0bf41acecbcc.png">
+
+
+
 <br>
