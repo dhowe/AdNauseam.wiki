@@ -190,6 +190,10 @@ Yes, AdNauseam does not collect or click Ads that occur on pages loaded in [priv
 
 This is generally not a good idea, as other blockers (uBlock, Privacy Badger, AdBlock Plus, etc.) may conflict with AdNauseam, and/or each other, and are unlikely to give added protection even in cases where they do not directly conflict.
 
+#### How to implement keybaord shortcuts in AdNauseam?
+
+AdNauseam follows the same patters as uBlock Origin regarding shortcuts, follow this documentation for usage: https://github.com/gorhill/uBlock/wiki/Keyboard-shortcuts.
+
 #### Can I combine AdNauseam and [TrackMeNot](https://cs.nyu.edu/trackmenot/)?
 
 Absolutely -- these two extensions should work happily together...
