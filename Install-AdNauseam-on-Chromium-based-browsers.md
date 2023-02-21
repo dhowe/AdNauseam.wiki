@@ -1,7 +1,5 @@
 [Google has banned AdNauseam](https://adnauseam.io/free-adnauseam.html) from its web store and have left users with no access to their data. Follow these instructions to install it anyway.
 
-<br>
-
 ## Backup your data
 
 _If you're a new AdNauseam user, or don't need your saved ads, jump to [Installation](#install-adnauseam)_
@@ -13,6 +11,8 @@ _If you're a new AdNauseam user, or don't need your saved ads, jump to [Installa
 <br>
 
 ## Install AdNauseam
+
+**Attention: As of 2022 desktop chromium-based browsers do not allow AdNauseam to be installed with the `.crx` file, only with the "load unpacked" folder method explained bellow.**
 
 #### Manual Install in Developer Mode
 1. Download the latest [adnauseam.chromium.zip](https://github.com/dhowe/AdNauseam/releases/latest/download/adnauseam.chromium.zip) file from [releases](https://github.com/dhowe/AdNauseam/releases/latest) 
