@@ -87,8 +87,7 @@ Yes, AdNauseam has used Firefox's Web Extensions API for some time now. If you n
 You can find AdNauseam development releases [here](https://github.com/dhowe/AdNauseam/releases/).
 To install, follow the instructions for your browser of choice below:
 
-- **[Chromium based browsers]
-](https://github.com/dhowe/AdNauseam/wiki/Install-AdNauseam-on-Chrome-Without-Google's-Permission)**
+- **[Chromium based browsers](https://github.com/dhowe/AdNauseam/wiki/Install-AdNauseam-on-Chrome-Without-Google's-Permission)**
 
 - **Firefox**
 
