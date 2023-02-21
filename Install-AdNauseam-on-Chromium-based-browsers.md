@@ -8,6 +8,8 @@ _If you're a new AdNauseam user, or don't need your saved ads, jump to [Installa
 2. Then click the ``View Ad Vault`` button
 3. Then click ``EXPORT`` at bottom-right
 
+<br>
+
 ## Install AdNauseam
 
 **Attention: As of 2022 desktop chromium-based browsers do not allow AdNauseam to be installed with the `.crx` file, only with the "load unpacked" folder method explained bellow.**
