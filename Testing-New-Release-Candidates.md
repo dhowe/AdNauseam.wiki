@@ -59,7 +59,8 @@ First make sure that you are working with the correct commit (check the hash) or
 - [ ]  Test reversing 'adn-allow' rules on "My Filters" (e.g.: https://github.com/dhowe/AdNauseam/issues/2110)
 - [ ]  Test that import/export buttons work for "My Rules"
 - [ ]  Test creating deleting and modifying the rules in "My Rules" (make sure to test `strictBlock` which is AdNauseam-specific 
-- [ ]  Test whitelist
+- [ ]  Test "Trusted Sites" list
+- [ ]  Test "Strict Block" list
 - [ ]  Check 2 version numbers in 'About' page (links.html)
 
 &nbsp;&nbsp;&nbsp;&nbsp;<b>Toolbar Icon</b>
