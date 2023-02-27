@@ -14,6 +14,7 @@ Here we document additional details like:
 - [How to install Beta releases](https://github.com/dhowe/AdNauseam/wiki/Installing-AdNauseam)
 - [Found a problem? Create a ticket...](https://github.com/dhowe/AdNauseam/issues)
 - [Permissons](https://github.com/dhowe/AdNauseam/wiki/Permissions)
+- [Published Papers](https://github.com/dhowe/AdNauseam/wiki/Published-Papers)
 &nbsp;
 
 And, for developers:
