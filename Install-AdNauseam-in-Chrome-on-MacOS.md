@@ -56,6 +56,12 @@ If you see the following message: “This extension is not listed in the Chrome 
 
 1. Open System Preferences, and navigate to Profiles. Ensure that the Downloaded -> `Enable AdNauseam` profile is selected.
 
+	#### Ventura (MacOS 13)
+	- System Settings
+	- Privacy & Security
+	- Scroll to the bottom to find Profiles
+	- Double click on AdNauseam
+	
 1. Click `Install...` in the top right, and click `Install` again in the following popup.
 
 1. Restart chrome.
