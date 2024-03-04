@@ -6,7 +6,6 @@
 ## Release
 
 - [ ] Release latest version on Github
-- [ ] Verify that https://adnauseam.io is linking to the correct latest version
 
 ## Upload 
 
