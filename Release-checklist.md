@@ -1,21 +1,21 @@
 ## Testing
 
-- [ ] Release latest release candidate version (vX.X.XbX) on Github. 
-- [ ] Validade the [full tests](https://github.com/dhowe/AdNauseam/wiki/Testing-New-Release-Candidates)
+- [ ] Distribute latest release candidate version (vX.X.X.Q) on Github
+- [ ] Validate the [full test set](https://github.com/dhowe/AdNauseam/wiki/Testing-New-Release-Candidates)
 
 ## Release
 
-- [ ] Release lastest version on Github
-- [ ] Check if https://adnauseam.io is linking to the correct latest version.
+- [ ] Release latest version on Github
+- [ ] Verify that https://adnauseam.io is linking to the correct latest version
 
 ## Upload 
 
-- [ ] Upload on Mozilla Firefox Extension store
-- [ ] Upload on Opera Extension store
-- [ ] Upload on Edge Extension store (only @dhowe can do that for now)
+- [ ] Upload on Mozilla/Firefox store
+- [ ] Upload on Opera store
+- [ ] Upload on Edge store (only @dhowe can do that for now)
 
 ## Approval
 
-- [ ] Approved on Mozilla Firefox Extension store
-- [ ] Approved on Opera Extension store
-- [ ] Approved on Edge Extension store
+- [ ] Approved on Mozilla store
+- [ ] Approved on Opera store
+- [ ] Approved on Edge store
