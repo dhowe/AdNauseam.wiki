@@ -1,4 +1,7 @@
-After running all tests on the latest beta release:
+## Testing
+
+- [ ] Release latest release candidate version (vX.X.XbX) on Github. 
+- [ ] Run the [full tests](https://github.com/dhowe/AdNauseam/wiki/Testing-New-Release-Candidates)
 
 ## Release
 
