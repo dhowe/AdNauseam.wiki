@@ -9,7 +9,7 @@
 
 ## Upload 
 
-- [ ] Upload on Mozilla/Firefox store
+- [ ] Upload on Mozilla store
 - [ ] Upload on Opera store
 - [ ] Upload on Edge store (only @dhowe can do that for now)
 
