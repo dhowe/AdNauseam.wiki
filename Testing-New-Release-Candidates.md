@@ -96,7 +96,14 @@ First make sure that you are working with the correct commit (check the hash) or
   * ImageAds: visit NYTimes/Youtube/Facebook(Right column only)... and verify image ads are hidden and appear in menu
 - [ ]  Test Ad-parsing from within dynamically-created iFrames: hidden and collected   
   Test cases: [Dynamic_iframe](http://rednoise.org/adntest/dynamic_iframe.html) 
-- [ ]  Test Ad-parsing from cosmetically-filtered iFrames: hidden but not collected (without cosmetic filters for any contained elements)  [here](http://lab-lamp.scm.cityu.edu.hk/adntest/iframe-cosm.html)                       
+- [ ]  Test Ad-parsing from cosmetically-filtered iFrames: hidden but not collected (without cosmetic filters for any contained elements)  [here](http://lab-lamp.scm.cityu.edu.hk/adntest/iframe-cosm.html)                  
+
+## Scriptlets-based adblocking.
+
+- [ ] Check if YouTube video ads are being hidden / no bugs reported
+- [ ] instagram sponsored posts
+(Add more for future documentation)
+
 ------------------
 ## Ad clicking
 
