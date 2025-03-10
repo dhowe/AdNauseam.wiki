@@ -11,4 +11,3 @@
 5. **Reload the extension**:  
    - Go back to **Manage Extensions** and toggle **Developer Mode** on (if not already).  
    - Click **Reload** on AdNauseam.  
-6. **Done!** AdNauseam is now updated.  
