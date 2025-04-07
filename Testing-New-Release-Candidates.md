@@ -96,7 +96,7 @@ First make sure that you are working with the correct commit (check the hash) or
   * ImageAds: visit NYTimes/Youtube/Facebook(Right column only)... and verify image ads are hidden and appear in menu
 - [ ]  Test Ad-parsing from within dynamically-created iFrames: hidden and collected   
   Test cases: [Dynamic_iframe](http://rednoise.org/adntest/dynamic_iframe.html) 
-- [ ]  Test Ad-parsing from cosmetically-filtered iFrames: hidden but not collected (without cosmetic filters for any contained elements)  [here](http://lab-lamp.scm.cityu.edu.hk/adntest/iframe-cosm.html)                  
+- [ ]  Test Ad-parsing from cosmetically-filtered iFrames: hidden but not collected (without cosmetic filters for any contained elements)                  
 
 ## Scriptlets-based adblocking.
 
@@ -160,7 +160,7 @@ DNT: Go to a DNT page (Ex: duckduckgo.com) and check the following items:
   * Visit sites(nytimes for example) where one or more _3rd-party_ requests are adn-ALLOWed and note their domains
 - [ ]  Test that outgoing cookies are always sent
 - [ ]  Test that incoming cookies are not allowed from responses to Ad visits, by checking cookies before/after
-(if only Channel ID cookies are allowed, it is ok for now) [TestCase](http://lab-lamp.scm.cityu.edu.hk/adntest/cookie-setting-ad.html)
+(if only Channel ID cookies are allowed, it is ok for now) 
 * To check headers for ad visits, please go to developer tools of the browser -> Network -> click on a request -> select 'Headers'. You can also click on 'XHR' type to filter the requests.(For a more detailed network logging, you can check Chrome Net-Internals of the [tools](#tools) listed below.)Please notice that, sometimes there is a “CAUTION: provisional headers are shown” message when you check headers in the console. If you see this message, the headers shown are not reliable. Therefore it should not be considered as a reference when checking the headers during test release/ debugging. Check other requests or use [Chrome Net-Internals](#tools) instead.
 ------------------
 
@@ -172,13 +172,6 @@ DNT: Go to a DNT page (Ex: duckduckgo.com) and check the following items:
 - [ ]  [chromium based only] disable uBlock and check whether the message is gone in vault and menu. (If the page was opened, it need to be refreshed)
 - [ ]  Test this for Adblock Plus/AdBlock/uBlock as well
 ------------------
-
-## Blocking
-- [ ]  Check that the request from the following test page is blocked by adnauseam by using the uBlock logger 
-[here](http://lab-lamp.scm.cityu.edu.hk/adntest/block.html)
-
-------------------
-
 
 ## Redirect-rules
 
@@ -289,8 +282,8 @@ __ADNAUSEAM IS DISABLED ON FIREFOX ANDROID FOR NOW__
 ------------------
 
 ### Basic Functions
-- [ ]  Blocking [here](http://lab-lamp.scm.cityu.edu.hk/adntest/block.html)
-- [ ]  Hiding [here](http://lab-lamp.scm.cityu.edu.hk/adntest/simple.html)
+- [ ]  Blocking
+- [ ]  Hiding
 - [ ]  Clicking
 - [ ]  Check DNT headers
 
