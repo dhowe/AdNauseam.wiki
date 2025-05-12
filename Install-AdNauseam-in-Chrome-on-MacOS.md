@@ -52,7 +52,7 @@ If you see the following message: “This extension is not listed in the Chrome 
 ```
 3. In your favorite text editor, make sure the string in the `ExtensionInstallAllowlist` block matches what you got in step 1, and save.
 
-1. Double click the now-verified `Enable AdNauseam` file-- you should see a `Profile installation` popup telling you to review it in System Preferences.
+1. Double click the now-verified `Enable AdNauseam` file - you should see a `Profile installation` popup telling you to review it in System Preferences.
 
 1. Open System Preferences, and navigate to Profiles. Ensure that the Downloaded -> `Enable AdNauseam` profile is selected.
 
