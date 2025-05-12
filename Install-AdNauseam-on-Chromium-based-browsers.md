@@ -48,8 +48,7 @@ To update AdNauseam manually while keeping your data:
 
    ![Screenshot 2025-05-12 at 22 18 48](https://github.com/user-attachments/assets/ce55d39c-b47d-43b0-95d2-7df9c7ecdb43)
 
-3. Download the latest [[adnauseam.chromium.zip](https://github.com/dhowe/AdNauseam/releases/latest/download/adnauseam.chromium.zip)](https://github.com/dhowe/AdNauseam/releases/latest/download/adnauseam.chromium.zip)
-
+3. Download the latest [adnauseam.chromium.zip](https://github.com/dhowe/AdNauseam/releases/latest/download/adnauseam.chromium.zip)
 4. Unzip the file and **overwrite the contents** of the existing `adnauseam.chromium` folder with the new version
 
 5. Return to `chrome://extensions/` and click **Reload** on AdNauseam
