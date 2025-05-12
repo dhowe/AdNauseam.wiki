@@ -34,6 +34,38 @@ This can be annoying, as Google intends, however there is a workaround for advan
 
 <br>
 
+## Manually Updating AdNauseam on Chromium
+
+To update AdNauseam manually while keeping your data:
+
+1. **(Optional but recommended)** [Backup your data](#backup-your-data)
+2. Locate the existing install folder:
+   * Go to `chrome://extensions/` (or `brave://extensions/` in the case of brave, and so on)
+   * Click **Details** under AdNauseam
+   * Check the **Source** field for the folder location
+
+![Screenshot 2025-05-12 at 22 18 48](https://github.com/user-attachments/assets/ce55d39c-b47d-43b0-95d2-7df9c7ecdb43)
+
+3. Download the latest [adnauseam.chromium.zip](https://github.com/dhowe/AdNauseam/releases/latest/download/adnauseam.chromium.zip)
+4. Unzip the file and **overwrite the contents** of the existing `adnauseam.chromium` folder with the new version
+5. Return to `chrome://extensions/` and click **Reload** on AdNauseam
+
+### Reimporting Your Saved Data 
+
+> Note: If you overwrite the existing folder correctly, all your data (ads, settings) will remain intact — **no need to reimport your data again**.
+
+1. Open AdNauseam settings
+2. Scroll to the bottom and click **Import Ads**
+3. Select your previously exported `.json` backup
+4. Your saved ads will be restored
+
+![Screenshot 2025-05-12 at 22 19 03](https://github.com/user-attachments/assets/04eb6081-a02d-4016-8d37-2711f8996e4a)
+
+
+---
+
+Let me know if you want this formatted for Markdown or HTML.
+
 ## Retrieve your saved data
 
 1. After you have AdNauseam up and running again, go back to the AdNauseam settings page
