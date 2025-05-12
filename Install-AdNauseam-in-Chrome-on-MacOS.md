@@ -4,7 +4,7 @@ If you see the following message: “This extension is not listed in the Chrome 
 
 1. Find the extension-id for AdNauseam by going to chrome://extensions/. In the .crx file for the current release, this is `pbpgknjglhpmcpimfhgpmbmkglpphkof`
 
-1. Save the following somewhere on your machine as `Enable AdNauseam.mobileconfig`:
+1. Save the following file somewhere on your machine as `Enable AdNauseam.mobileconfig`:
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
@@ -50,7 +50,8 @@ If you see the following message: “This extension is not listed in the Chrome 
   </dict>
 </plist>
 ```
-3. In your favorite text editor, make sure the string in the `ExtensionInstallAllowlist` block matches what you got in step 1, and save.
+
+1. In your favorite text editor, make sure the string in the `ExtensionInstallAllowlist` block matches what you got in step 1, and save.
 
 1. Double click the now-verified `Enable AdNauseam` file - you should see a `Profile installation` popup telling you to review it in System Preferences.
 
