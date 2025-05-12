@@ -8,7 +8,6 @@ _If you're a new AdNauseam user, or don't need your saved ads, jump to [Installa
 2. Then click the ``View Ad Vault`` button
 3. Then click ``EXPORT`` at bottom-right
 
-<br>
 
 ## Install AdNauseam
 
@@ -32,7 +31,6 @@ _If you're a new AdNauseam user, or don't need your saved ads, jump to [Installa
 
 This can be annoying, as Google intends, however there is a workaround for advanced users on [Windows](https://github.com/dhowe/AdNauseam/wiki/Install-AdNauseam-in-Chrome-on-Windows) and [MacOS](https://github.com/dhowe/AdNauseam/wiki/Install-AdNauseam-in-Chrome-on-MacOS). Unfortunately we don't know of workarounds (as yet) for other platforms.
 
-<br>
 
 ## Manually Updating AdNauseam on Chromium
 
