@@ -36,7 +36,7 @@ This can be annoying, as Google intends, however there is a workaround for advan
 
 To update AdNauseam manually while keeping your data:
 
-1. **[Backup your data](#backup-your-data)** (Optional but recommended)
+1. [Backup your data](#backup-your-data) (Optional but recommended)
 
 2. Locate the existing install folder:
 
