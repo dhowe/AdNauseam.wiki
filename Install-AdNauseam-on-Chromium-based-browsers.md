@@ -12,7 +12,7 @@ _If you're a new AdNauseam user, or don't need your saved ads, jump to [Installa
 
 ## Install AdNauseam
 
-**Attention: As of 2022 desktop chromium-based browsers do not allow AdNauseam to be installed with the `.crx` file, only with the "load unpacked" folder method explained bellow.**
+**Attention: As of 2022, desktop chromium-based browsers no longer extensions to be installed with the `.crx` file, only via the "load unpacked" folder method explained below.**
 
 #### Manual Install in Developer Mode
 1. Download the latest [adnauseam.chromium.zip](https://github.com/dhowe/AdNauseam/releases/latest/download/adnauseam.chromium.zip) file from [releases](https://github.com/dhowe/AdNauseam/releases/latest) 
@@ -22,12 +22,12 @@ _If you're a new AdNauseam user, or don't need your saved ads, jump to [Installa
 
 3. In the Chrome menu, click Windows > Extensions or type chrome://extensions/ in the address bar  
 4. Make sure the 'Developer Mode' checkbox is ticked
-5. Click 'Load unpacked extension' and go to the folder from step 1. Make sure you select the folder with the name 'adnauseam.chromium' (without a version number)
+5. Click 'Load unpacked extension' and go to the folder from step 1. Make sure you select the folder called 'adnauseam.chromium' (without a version number)
 6. If you have previously exported your ads, you can now [import](#retrieve-your-saved-data) them
 
 <br>
 
-*&nbsp;Note that each time you restart Chrome you may be prompted to ``Disable Developer Mode Extensions``. Hit ``Cancel`` and continue.<br/>  
+*&nbsp;Note that each time you restart Chrome you may be prompted to ``Disable Developer Mode Extensions``. &nbsp; Hit ``Cancel`` and continue.<br/>  
 ![image](https://cloud.githubusercontent.com/assets/27123/21674871/5041d6c6-d338-11e6-9112-9dcebb5553e6.png)
 
 This can be annoying, as Google intends, however there is a workaround for advanced users on [Windows](https://github.com/dhowe/AdNauseam/wiki/Install-AdNauseam-in-Chrome-on-Windows) and [MacOS](https://github.com/dhowe/AdNauseam/wiki/Install-AdNauseam-in-Chrome-on-MacOS). Unfortunately we don't know of workarounds (as yet) for other platforms.
