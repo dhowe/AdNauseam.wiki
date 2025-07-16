@@ -1,19 +1,25 @@
 [Google has banned AdNauseam](https://adnauseam.io/free-adnauseam.html) from its web store and have left users with no access to their data. Follow these instructions to install it anyway.
 
-## Backup your data
+## ⚠️ Important: Chrome support for Manifest V2 is ending
+Since July 2025, Chrome has started to fully disable support for Manifest V2 extensions — including AdNauseam. In order to continue using it, you need to do the following:
 
-_If you're a new AdNauseam user, or don't need your saved ads, jump to [Installation](#install-adnauseam)_
+1. Visit chrome://flags/#allow-legacy-mv2-extension
 
-1. Click on the AdNauseam icon in the toolbar
-2. Then click the ``View Ad Vault`` button
-3. Then click ``EXPORT`` at bottom-right
+2. Enable "Allow legacy Manifest V2 extensions"
 
+<img width="1092" height="897" alt="Screenshot 2025-07-16 at 15 39 27" src="https://github.com/user-attachments/assets/29316950-720f-469c-bf41-38ffcba2369b" />
+
+
+3. Restart Chrome
+
+*This workaround is temporary. Google may remove it at any time. We strongly recommend switching to a browser that respects user freedom, such as Firefox or Brave. See browser alternatives.*# 
 
 ## Install AdNauseam
 
 **Attention: As of 2022, desktop chromium-based browsers no longer extensions to be installed with the `.crx` file, only via the "load unpacked" folder method explained below.**
 
 #### Manual Install in Developer Mode
+
 1. Download the latest [adnauseam.chromium.zip](https://github.com/dhowe/AdNauseam/releases/latest/download/adnauseam.chromium.zip) file from [releases](https://github.com/dhowe/AdNauseam/releases/latest) 
 2. Extract the zip file to a folder where it can remain after install  
 
@@ -67,6 +73,14 @@ To update AdNauseam manually while keeping your data:
 
 ---
 
+## Backup your data
+
+_If you're a new AdNauseam user, or don't need your saved ads, jump to [Installation](#install-adnauseam)_
+
+1. Click on the AdNauseam icon in the toolbar
+2. Then click the ``View Ad Vault`` button
+3. Then click ``EXPORT`` at bottom-right
+
 ## Retrieve your saved data
 
 1. After you have AdNauseam up and running again, go back to the AdNauseam settings page
@@ -93,7 +107,5 @@ If __Google has lost your trust__, as it has ours, you might want to move to a b
 Brave blocks Ads by default and trackers, so if you want to optimise its configuration in order to have the most amount of ads collected and clicked, change the "tracking and ads blocking" to "Disabled". AdNauseam will still continue to be blocking trackers and hiding ads, but clicking and collecting the most of them as intended by the extension.
      
 <img width="1086" alt="Screenshot 2023-02-21 at 02 49 08" src="https://user-images.githubusercontent.com/4967860/220227228-a8176dae-1b80-4d1e-8250-0bf41acecbcc.png">
-
-
 
 <br>
