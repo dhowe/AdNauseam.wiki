@@ -1,7 +1,7 @@
-[Google has banned AdNauseam](https://adnauseam.io/free-adnauseam.html) from its web store and have left users with no access to their data. Follow these instructions to install it anyway.
+[Google has banned AdNauseam](https://adnauseam.io/free-adnauseam.html) from its web store and left users with no access to their data. Follow these instructions to install it anyway.
 
 ## ⚠️ Important: Chrome support for Manifest V2 is ending
-Since July 2025, Chrome has started to fully disable support for Manifest V2 extensions — including AdNauseam. In order to continue using it, you need to do the following:
+As of July 2025, Google has begun disabling support for Manifest V2 browser extensions — including AdNauseam. In order to continue using it, please following these steps:
 
 1. Visit chrome://flags/#allow-legacy-mv2-extension
 
@@ -12,7 +12,7 @@ Since July 2025, Chrome has started to fully disable support for Manifest V2 ext
 
 3. Restart Chrome
 
-*This workaround is temporary. Google may remove it at any time. We strongly recommend switching to a browser that respects user freedom, such as Firefox or Brave. [See what browsers does AdNauseam work with](https://github.com/dhowe/AdNauseam/wiki/FAQ#what-browsers-does-adnauseam-work-with)*. 
+*Note that the above workaround is temporary and Google could remove it at any time. We strongly recommend switching to a browser that respects privacy and user freedom, such as Firefox or Brave. [See the browsers that AdNauseam is fully compatible with](https://github.com/dhowe/AdNauseam/wiki/FAQ#what-browsers-does-adnauseam-work-with)*. 
 
 ## Install AdNauseam
 
