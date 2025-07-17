@@ -10,6 +10,7 @@ As of July 2025, Google has begun disabling support for Manifest V2 browser exte
 <img width="1092" height="897" alt="Screenshot 2025-07-16 at 15 39 27" src="https://github.com/user-attachments/assets/29316950-720f-469c-bf41-38ffcba2369b" />
 
 3. Restart Chrome
+
 *Note that the above workaround is temporary and Google could remove it at any time. We strongly recommend switching to a browser that respects privacy and user freedom, such as Firefox or Brave. [See the browsers that AdNauseam is fully compatible with](https://github.com/dhowe/AdNauseam/wiki/FAQ#what-browsers-does-adnauseam-work-with)*. 
 
 ## Install AdNauseam
@@ -33,7 +34,7 @@ As of July 2025, Google has begun disabling support for Manifest V2 browser exte
 *&nbsp;Note that each time you restart Chrome you may be prompted to ``Disable Developer Mode Extensions``. &nbsp; Hit ``Cancel`` and continue.<br/>  
 ![image](https://cloud.githubusercontent.com/assets/27123/21674871/5041d6c6-d338-11e6-9112-9dcebb5553e6.png)
 
-This can be annoying, as Google intends, however there is a workaround for advanced users on [Windows](https://github.com/dhowe/AdNauseam/wiki/Install-AdNauseam-in-Chrome-on-Windows) and [MacOS](https://github.com/dhowe/AdNauseam/wiki/Install-AdNauseam-in-Chrome-on-MacOS). Unfortunately we don't know of workarounds (as yet) for other platforms.
+This is annoying, as Google intends, however there is a workaround for advanced users on [Windows](https://github.com/dhowe/AdNauseam/wiki/Install-AdNauseam-in-Chrome-on-Windows) and [MacOS](https://github.com/dhowe/AdNauseam/wiki/Install-AdNauseam-in-Chrome-on-MacOS). Unfortunately we don't know of workarounds (as yet) for other platforms.
 
 
 ## Manually Updating AdNauseam on Chromium
