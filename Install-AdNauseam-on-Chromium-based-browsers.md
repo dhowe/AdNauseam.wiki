@@ -10,8 +10,7 @@ As of July 2025, Google has begun disabling support for Manifest V2 browser exte
 <img width="1092" height="897" alt="Screenshot 2025-07-16 at 15 39 27" src="https://github.com/user-attachments/assets/29316950-720f-469c-bf41-38ffcba2369b" />
 
 3. Restart Chrome
-
-*Note that the above workaround is temporary and Google could remove it at any time. We strongly recommend switching to a browser that respects privacy and user freedom, such as Firefox or Brave. [See the browsers that AdNauseam is fully compatible with](https://github.com/dhowe/AdNauseam/wiki/FAQ#what-browsers-does-adnauseam-work-with)*. 
+<br>*Note that the above workaround is temporary and Google could remove it at any time. We strongly recommend switching to a browser that respects privacy and user freedom, such as Firefox or Brave. [See the browsers that AdNauseam is fully compatible with](https://github.com/dhowe/AdNauseam/wiki/FAQ#what-browsers-does-adnauseam-work-with)*. 
 
 ## Install AdNauseam
 
