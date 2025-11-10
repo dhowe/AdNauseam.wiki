@@ -112,7 +112,7 @@ It is possible, but since your adblocker will likely block some, or all, of the 
 #### What is AdNauseam's performance like? Will it speed up or slow down my browsing?
 AdNauseam is significantly faster (and safer) than using either of the two most popular blockers, Adblock or Adblock Plus, and nearly twice as fast as using no blocker at all. Metrics with more browsers and adblockers on the way...
 
-![Benchmark](https://raw.githubusercontent.com/cqx931/AdNauseam/images/wikiImage/20160113.png)  
+<!--![Benchmark](https://raw.githubusercontent.com/cqx931/AdNauseam/images/wikiImage/20160113.png)  -->
 
 Tested on the [top 15 most popular news sites](http://www.ebizmba.com/articles/news-websites), with Chrome v55.0.28, Jan 13, 2017<br/>
 AdNauseam v3.1.2, Adblock Plus v1.12.4, AdBlock v3.8.4
