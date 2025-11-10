@@ -77,7 +77,7 @@ _Note: you should always disable other adblockers while using AdNauseam_
 
 #### What browsers does AdNauseam work with?
 
-AdNauseam is compatible with all Chromium-based based browsers (e.g. Brave, Opera, Iron, Comodo Dragon, Vivaldi, Kiwi etc), as well as Firefox derivatives (e.g., Firefox Mobile, Waterfox, etc). It requires extensive workarounds on [Google Chrome](https://github.com/dhowe/AdNauseam/wiki/Install-AdNauseam-on-Chrome-Without-Google's-Permission) (and on a certain paternal Firefox [derivative](https://forum.palemoon.org/viewtopic.php?t=16504])), where it has been disallowed. If you are interested in working on a version for another browser, please [contact the developers](mailto:adnauseam@rednoise.org) directly (please do not create a github issue for such requests).
+AdNauseam is compatible with all Chromium-based based browsers (e.g. Brave, Opera, Iron, Comodo Dragon, Vivaldi, Kiwi etc), as well as Firefox derivatives (e.g., Firefox Mobile, Waterfox, etc). It requires workarounds on [Google Chrome](https://github.com/dhowe/AdNauseam/wiki/Install-AdNauseam-on-Chromium-browsers) (and on a certain paternal Firefox [derivative](https://forum.palemoon.org/viewtopic.php?t=16504])), where it has been disallowed. If you are interested in working on a version for another browser, please [contact the developers](mailto:adnauseam@rednoise.org) directly (please do not create a github issue for such requests).
 
 #### Is AdNauseam compatible with Firefox Web Extensions?
 
@@ -100,7 +100,7 @@ To install, follow the instructions for your browser of choice below:
  1. Download an ["Opera" release](https://github.com/dhowe/AdNauseam/releases/). The file format is .nex.
  2. In your Opera Browser navigate to Opera > Preferences. In the side bar select the *puzzle piece* symbol/"Extensions".
  3. Drag the file you downloaded in i) and drop it over the open extension page. A notification will inform about the the permissions it asks for. Click "Install".
- 3. **IMPORTANT** In Opera Browser to block ads on search engines such as google.com, **it is now necessary that in the add-on configurations you check the option** `Allow access to serach page results`:
+ 3. **IMPORTANT** In Opera Browser to block ads on search engines such as google.com, **it is now necessary that in the add-on configurations you check the option** `Allow access to search page results`:
 
 ![](https://user-images.githubusercontent.com/4967860/143271753-1155d7af-331c-43be-ba13-1f1292bd9f64.png)
 
