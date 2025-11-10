@@ -65,7 +65,7 @@
 
 #### How do I install AdNauseam?
 
-You can find easy install links for AdNauseam on <a href="https://addons.mozilla.org/en-US/firefox/addon/adnauseam/" target="_new">Firefox</a>, or <a href="https://addons.opera.com/en/extensions/details/adnauseam-2" target="_new">Opera</a>. Just click 'install' and get started. For *Chromium-based browsers* (Chrome, Brave, Edge etc..), you will need to follow [these instructions](https://github.com/dhowe/AdNauseam/wiki/Install-AdNauseam-on-Chromium-based-browsers)*.
+You can find easy install links for AdNauseam on <a href="https://addons.mozilla.org/en-US/firefox/addon/adnauseam/" target="_new">Firefox</a>, or <a href="https://addons.opera.com/en/extensions/details/adnauseam-2" target="_new">Opera</a>. Just click 'install' and get started. For *Chromium-based browsers* (Chrome, Brave, Edge etc..), you will need to follow [these instructions](https://github.com/dhowe/AdNauseam/wiki/Install-AdNauseam-on-Chromium-browsers)*.
 
 _Note: you should always disable other adblockers while using AdNauseam_
 
@@ -87,7 +87,7 @@ Yes, AdNauseam has used Firefox's Web Extensions API for some time now. If you n
 You can find AdNauseam development releases [here](https://github.com/dhowe/AdNauseam/releases/).
 To install, follow the instructions for your browser of choice below:
 
-- **[Chromium based browsers](https://github.com/dhowe/AdNauseam/wiki/Install-AdNauseam-on-Chromium-based-browsers)**
+- **[Chromium based browsers](https://github.com/dhowe/AdNauseam/wiki/Install-AdNauseam-on-Chromium-browsers)**
 
 - **Firefox**
 
