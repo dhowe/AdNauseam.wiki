@@ -134,7 +134,7 @@ Various parties may be able to detect AdNauseam, including websites (with Ads) t
 
 #### Does AdNauseam's automatic Ad-clicking create billable events for advertisers?
 
-It depends on the advertising business model and the degree of effort they are willing to put into filtering. Some might, others would not.
+It depends on the advertising business model and the degree of effort they are willing to put into filtering. Some might, others would not. See [this article](https://rednoise.org/AdNauseamVsGoogle.pdf) for some initial testing on this question. 
 
 #### How and why does AdNauseam make exceptions for non-tracking ads?
 
