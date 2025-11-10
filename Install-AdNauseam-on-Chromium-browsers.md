@@ -1,4 +1,4 @@
-[Google has banned AdNauseam](https://adnauseam.io/free-adnauseam.html) from its web store. Worse yet, Google now has begun disabling support for Manifest V2 browser extensions — including AdNauseam. In order to continue using it, you need to start Google Chrome manually as follows, adjusting your path as needed:
+[Google has banned AdNauseam](https://adnauseam.io/free-adnauseam.html) from its web store, forcing it to be side-loaded. Additionally Google has disabled support for Manifest V2 browser extensions — including AdNauseam. In order to continue using it, you need to start Google Chrome manually as follows, adjusting your path as needed:
 
 **Mac**
 ```
