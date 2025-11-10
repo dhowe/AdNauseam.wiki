@@ -65,10 +65,9 @@
 
 #### How do I install AdNauseam?
 
-You can find easy install links for AdNauseam on <a href="https://addons.mozilla.org/en-US/firefox/addon/adnauseam/" target="_new">Firefox</a>, or <a href="https://addons.opera.com/en/extensions/details/adnauseam-2" target="_new">Opera</a>. Just click 'install' and get started. For *Chromium-based browsers* (Chrome, Brave, Edge etc..), you will need to follow [these instructions](https://github.com/dhowe/AdNauseam/wiki/Install-AdNauseam-on-Chromium-browsers)*.
+You can find easy install links for AdNauseam on <a href="https://addons.mozilla.org/en-US/firefox/addon/adnauseam/" target="_new">Firefox</a>, or <a href="https://addons.opera.com/en/extensions/details/adnauseam-2" target="_new">Opera</a>. Just click 'install' and get started. For Chromium-based browsers (Chrome, Brave, Edge etc..), you will need to follow [these instructions](https://github.com/dhowe/AdNauseam/wiki/Install-AdNauseam-on-Chromium-browsers).
 
-_Note: you should always disable other adblockers while using AdNauseam_
-
+_Note: it is recommended to disable other adblockers while using AdNauseam_
 
 #### How do I uninstall AdNauseam?
 * [In Firefox](https://support.mozilla.org/en-US/kb/troubleshoot-issues-with-plugins-fix-problems#w_manually-uninstalling-a-plugin)
