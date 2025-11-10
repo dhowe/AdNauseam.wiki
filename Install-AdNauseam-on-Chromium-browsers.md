@@ -15,7 +15,7 @@ $ /usr/bin/google-chrome --disable-features=ExtensionManifestV2Unsupported
 start "C:\Program Files\Google\Chrome\Application\chrome.exe" --disable-features=ExtensionManifestV2Unsupported
 ```
 
-<br><br>*Note that the above workaround is temporary and Google could remove it at any time. We strongly recommend switching to a browser that respects privacy and user freedom, such as Firefox or Brave. [See the browsers that AdNauseam is fully compatible with](https://github.com/dhowe/AdNauseam/wiki/FAQ#what-browsers-does-adnauseam-work-with)*. 
+<br><br>*Note that the above workarounds are TEMPORARY and likely to be removed by Google at any time. We strongly recommend switching to a browser that respects privacy and user freedom, such as Firefox or Brave. [See the browsers that AdNauseam is fully compatible with](https://github.com/dhowe/AdNauseam/wiki/FAQ#what-browsers-does-adnauseam-work-with)*. 
 
 ## Install AdNauseam
 
