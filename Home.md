@@ -15,6 +15,7 @@ Here we document additional details like:
 - [Found a problem? Create a ticket...](https://github.com/dhowe/AdNauseam/issues)
 - [Permissons](https://github.com/dhowe/AdNauseam/wiki/Permissions)
 - [Published Papers](https://github.com/dhowe/AdNauseam/wiki/Published-Papers)
+- [AdNauseam Lite, the MV3 version of AdNauseam](https://github.com/dhowe/AdNauseam/wiki/AdNauseam-Lite)
 &nbsp;
 
 And, for developers:
@@ -22,6 +23,8 @@ And, for developers:
 - [How-to build AdNauseam from source](https://github.com/dhowe/AdNauseam/wiki/Building-AdNauseam-from-source-(for-developers))...
 - [How-to test a release candidate?](https://github.com/dhowe/AdNauseam/wiki/Testing-New-Release-Candidates)...
 - [The Developer FAQ](https://github.com/dhowe/AdNauseam/wiki/Developer-FAQ)
+- [How AdNauseam Lite works](https://github.com/dhowe/AdNauseam/wiki/How-AdNauseam-Lite-works)
+- [How-to build AdNauseam Lite from source](https://github.com/dhowe/AdNauseam/wiki/AdNauseam-Lite-for-developers)...
 - [Our Project Statement](https://github.com/dhowe/AdNauseam/wiki/Project-Statement)
 
 
