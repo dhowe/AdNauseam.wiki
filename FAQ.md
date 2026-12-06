@@ -169,7 +169,13 @@ The Ad vault limits the initial number of displayed ads to 300 when the vault op
 
 In contrast to other blockers, AdNauseam does not block conventional, visual Ads, but hides them instead (when configured by the user to do so). This does not prevent such resources from being downloaded, but only impacts the way the page is rendered in your browser.  This is done as safely as possible, with cookies, and other identifiers disabled (by default) for all Ad requests.
 
-Once an Ad has been detected, CSS is used to render it invisible and to collapse the surrounding DOM if necessary. The rules for Ad detection are stored in a wide range of community-sourced and managed filter lists, each of which may be  enabled or disabled in the 3rd-party-filters panel. Additionally, hiding itself may be disabled, either globally, for a site, or for a page, via the settings panels.
+Once an Ad has been detected, CSS is used to render it invisible. Unlike most blockers, AdNauseam does not hide Ads with `display:none`: many Ad scripts only request and render an Ad once its slot is detected on screen, so an element with no box would never be rendered, and could not be collected. Instead the element keeps its natural size, but is made transparent, taken out of the page flow, and unclickable:
+
+    position:absolute!important; left:0!important; right:0!important; opacity:0!important; pointer-events:none!important; z-index:-2147483647!important;
+
+On 'strict blocked' pages, and in Strict-Blocking Mode, `display:none!important` is used instead. Both styles can be changed in the advanced settings (`hidingStyleNormal`, `hidingStyleStrict`).
+
+The rules for Ad detection are stored in a wide range of community-sourced and managed filter lists, each of which may be  enabled or disabled in the 3rd-party-filters panel. Additionally, hiding itself may be disabled, either globally, for a site, or for a page, via the settings panels.
 
 #### How does AdNauseam "click Ads"?
 
